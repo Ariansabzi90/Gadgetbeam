@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <a href=https://aiolearn.com></a>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>بهروزسیر | آژانس هواپیمایی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+        html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, black, rgb(0, 0, 59));
+  
+}
+        body {
+            font-family: 'Vazirmatn', 'Noto Naskh Arabic', serif;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            background: linear-gradient(135deg, black, darkblue);
+        
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .flight-search-tab {
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); 
+        }
+        
+        .destination-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.5s ease;
+        }
+        
+        img {
+            transition: opacity 0.5s ease;
+        }
+        
+        img[loading="lazy"] {
+            opacity: 0;
+        }
+        
+        img[loading="lazy"].loaded {
+            opacity: 1;
+        }
+        
+        .offer-card {
+            background: linear-gradient(135deg, #4000ff, darkblue);
+            color: white;
+        }
+        
+        .testimonial-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- نوار بالایی -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-plane text-blue-600 text-2xl ml-2"></i>
+                <h1 class="text-xl font-bold text-blue-600">بهروزسیر</h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-6 space-x-reverse">
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">صفحه اصلی</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">پروازها</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">هتل‌ها</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">تورها</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">تماس با ما</a>
+            </nav>
+            
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <a href="#" class="text-gray-700 hover:text-blue-600">
+                    <i class="fas fa-user text-lg"></i>
+                </a>
+                <button class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش اصلی -->
+    <main>
+        
+        <section class="hero py-20 text-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">سفرهای رویایی با بهروزسیر</h2>
+                    <p class="text-xl mb-8">بهترین مقاصد گردشگری را با مناسب‌ترین قیمت‌ها تجربه کنید</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- مقاصد محبوب -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">مقاصد محبوب</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">بهترین مقاصد گردشگری که توسط مسافران بهروزسیر انتخاب شده‌اند</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- مقصد 1 -->
+                    <div class="destination-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1524235325756-750277bf9ac6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                 alt="استانبول" 
+                                 class="w-full h-full object-cover"
+                                 loading="lazy"
+                                 onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDUwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2VlZSIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiM5OTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuiFreS9juS4juS4gOWFpeW5v+WQjTwvdGV4dD48L3N2Zz4='">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs px-2 py-1 rounded">پیشنهاد ویژه</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">استانبول</h3>
+                            <p class="text-gray-600 text-sm mt-1">ترکیه</p>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-blue-600 font-medium">از ۲,۵۰۰,۰۰۰ تومان</span>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- مقصد 2 -->
+                    <div class="destination-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="دبی" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">دبی</h3>
+                            <p class="text-gray-600 text-sm mt-1">امارات متحده عربی</p>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-blue-600 font-medium">از ۳,۲۰۰,۰۰۰ تومان</span>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- مقصد 3 -->
+                    <div class="destination-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520967824495-b529aeba26df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="باکو" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">باکو</h3>
+                            <p class="text-gray-600 text-sm mt-1">آذربایجان</p>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-blue-600 font-medium">از ۱,۸۰۰,۰۰۰ تومان</span>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- مقصد 4 -->
+                    <div class="destination-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="کوالالامپور" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                            <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs px-2 py-1 rounded">جدید</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-lg text-gray-800">کوالالامپور</h3>
+                            <p class="text-gray-600 text-sm mt-1">مالزی</p>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-blue-600 font-medium">از ۴,۵۰۰,۰۰۰ تومان</span>
+                                <button class="text-blue-600 hover:text-blue-800">
+                                    <i class="fas fa-arrow-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-10">
+                    <a href="#" class="inline-block border-2 border-blue-600 text-blue-600 font-medium px-6 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">
+                        مشاهده همه مقاصد
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- پیشنهادهای ویژه -->
+        <section class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">پیشنهادهای ویژه</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">بهترین تخفیف‌ها و پیشنهادهای ویژه برای سفرهای شما</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- پیشنهاد 1 -->
+                    <div class="offer-card rounded-xl overflow-hidden shadow-lg">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-yellow-300 font-medium">پیشنهاد طلایی</span>
+                                    <h3 class="text-2xl font-bold mt-2">تور استانبول</h3>
+                                    <p class="mt-2 opacity-90">۵ شب و ۶ روز با هتل ۴ ستاره</p>
+                                </div>
+                                <div class="bg-white/20 rounded-full w-12 h-12 flex items-center justify-center">
+                                    <i class="fas fa-percentage text-xl"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6 pt-6 border-t border-white/20">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <span class="block text-sm opacity-80">قیمت قبلی</span>
+                                        <span class="line-through">۴,۵۰۰,۰۰۰ تومان</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="block text-sm opacity-80">قیمت ویژه</span>
+                                        <span class="text-xl font-bold">۳,۷۰۰,۰۰۰ تومان</span>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full mt-6 bg-white text-blue-600 py-3 rounded-lg font-medium hover:bg-gray-100 transition">
+                                    رزرو آنلاین
+                                    <i class="fas fa-arrow-left mr-2"></i>
+                                </button>
+                                
+                                <div class="flex items-center mt-4 text-sm opacity-90">
+                                    <i class="fas fa-clock ml-2"></i>
+                                    <span>تا ۱۵ مرداد ۱۴۰۲</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- پیشنهاد 2 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-blue-600 font-medium">پرواز داخلی</span>
+                                    <h3 class="text-2xl font-bold text-gray-800 mt-2">تهران به مشهد</h3>
+                                    <p class="mt-2 text-gray-600">پرواز رفت و برگشت</p>
+                                </div>
+                                <div class="bg-blue-100 rounded-full w-12 h-12 flex items-center justify-center text-blue-600">
+                                    <i class="fas fa-plane text-xl"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6 pt-6 border-t border-gray-200">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <span class="block text-sm text-gray-500">قیمت قبلی</span>
+                                        <span class="line-through text-gray-500">۱,۲۰۰,۰۰۰ تومان</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="block text-sm text-gray-500">قیمت ویژه</span>
+                                        <span class="text-xl font-bold text-blue-600">۹۵۰,۰۰۰ تومان</span>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full mt-6 bg-blue-600 text-white py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+                                    رزرو آنلاین
+                                    <i class="fas fa-arrow-left mr-2"></i>
+                                </button>
+                                
+                                <div class="flex items-center mt-4 text-sm text-gray-500">
+                                    <i class="fas fa-clock ml-2"></i>
+                                    <span>تا ۱۰ مرداد ۱۴۰۲</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- پیشنهاد 3 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-green-600 font-medium">تور لحظه آخری</span>
+                                    <h3 class="text-2xl font-bold text-gray-800 mt-2">دبی</h3>
+                                    <p class="mt-2 text-gray-600">۳ شب و ۴ روز با هتل ۵ ستاره</p>
+                                </div>
+                                <div class="bg-green-100 rounded-full w-12 h-12 flex items-center justify-center text-green-600">
+                                    <i class="fas fa-gem text-xl"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6 pt-6 border-t border-gray-200">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <span class="block text-sm text-gray-500">قیمت قبلی</span>
+                                        <span class="line-through text-gray-500">۳,۸۰۰,۰۰۰ تومان</span>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="block text-sm text-gray-500">قیمت ویژه</span>
+                                        <span class="text-xl font-bold text-green-600">۲,۹۹۰,۰۰۰ تومان</span>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full mt-6 bg-green-600 text-white py-3 rounded-lg font-medium hover:bg-green-700 transition">
+                                    رزرو آنلاین
+                                    <i class="fas fa-arrow-left mr-2"></i>
+                                </button>
+                                
+                                <div class="flex items-center mt-4 text-sm text-gray-500">
+                                    <i class="fas fa-clock ml-2"></i>
+                                    <span>فقط ۵ ظرفیت باقی مانده</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- چرا بهروزسیر؟ -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">چرا بهروزسیر؟</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">ما بهترین خدمات را برای تجربه‌ای بی‌نظیر از سفر ارائه می‌دهیم</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-shield-alt text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">امنیت بالا</h3>
+                        <p class="text-gray-600">با خیال راحت سفر کنید. تمام پروازها و هتل‌های ما دارای استانداردهای ایمنی بالا هستند.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-tag text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">بهترین قیمت</h3>
+                        <p class="text-gray-600">ما تضمین می‌کنیم بهترین قیمت‌ها را برای شما ارائه دهیم. در غیر این صورت تفاوت قیمت را پرداخت می‌کنیم.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-headset text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">پشتیبانی ۲۴/۷</h3>
+                        <p class="text-gray-600">تیم پشتیبانی ما در هر ساعت از شبانه‌روز آماده پاسخگویی به سوالات و حل مشکلات شماست.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-plane-departure text-yellow-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">پروازهای متنوع</h3>
+                        <p class="text-gray-600">با بیش از ۵۰ شرکت هواپیمایی همکاری می‌کنیم تا بهترین گزینه‌های پرواز را به شما ارائه دهیم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- پاورقی -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-plane text-blue-400 text-2xl ml-2"></i>
+                        <h3 class="text-xl font-bold">بهروزسیر</h3>
+                    </div>
+                    <p class="text-gray-400 mb-4">آژانس هواپیمایی بهروزسیر با سال‌ها تجربه در زمینه ارائه خدمات مسافرتی و گردشگری، آماده خدمت‌رسانی به شما عزیزان می‌باشد.</p>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2">لینک‌های سریع</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">صفحه اصلی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">پروازها</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">هتل‌ها</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">تورها</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2">خدمات</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">رزرو پرواز</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">رزرو هتل</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">تورهای داخلی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">تورهای خارجی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">بیمه مسافرتی</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2">تماس با ما</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-blue-400 mt-1 ml-2"></i>
+                            <span class="text-gray-400">تهران، خیابان ولیعصر، پلاک ۱۰۰</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-blue-400 ml-2"></i>
+                            <span class="text-gray-400">۰۲۱-۲۲۲۲۲۲۲۲</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-blue-400 ml-2"></i>
+                            <span class="text-gray-400">info@behrozseir.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-6 mt-6 border-t border-gray-800 text-center text-gray-500 text-sm">
+                <p>© ۱۴۰۲ تمام حقوق برای آژانس هواپیمایی بهروزسیر محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu functionality
+            const setupMobileMenu = () => {
+                const hamburgerBtn = document.querySelector('button:has(.fa-bars)');
+                const mobileMenu = document.createElement('div');
+                mobileMenu.className = 'fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-500 md:hidden';
+                mobileMenu.innerHTML = `
+                    <div class="p-4 h-full overflow-y-auto">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="flex items-center">
+                                <i class="fas fa-plane text-blue-600 text-2xl ml-2"></i>
+                                <h1 class="text-xl font-bold text-blue-600">بهروزسیر</h1>
+                            </div>
+                            <button class="text-gray-700 text-2xl close-menu">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <nav class="space-y-6">
+                            <a href="#" class="block text-gray-700 text-lg font-medium hover:text-blue-600 py-2 px-4 rounded-lg hover:bg-gray-100 transition">صفحه اصلی</a>
+                            <a href="#" class="block text-gray-700 text-lg font-medium hover:text-blue-600 py-2 px-4 rounded-lg hover:bg-gray-100 transition">پروازها</a>
+                            <a href="#" class="block text-gray-700 text-lg font-medium hover:text-blue-600 py-2 px-4 rounded-lg hover:bg-gray-100 transition">هتل‌ها</a>
+                            <a href="#" class="block text-gray-700 text-lg font-medium hover:text-blue-600 py-2 px-4 rounded-lg hover:bg-gray-100 transition">تورها</a>
+                            <a href="#" class="block text-gray-700 text-lg font-medium hover:text-blue-600 py-2 px-4 rounded-lg hover:bg-gray-100 transition">تماس با ما</a>
+                        </nav>
+                    </div>
+                `;
+                document.body.appendChild(mobileMenu);
+
+                hamburgerBtn.addEventListener('click', function() {
+                    mobileMenu.classList.remove('-translate-x-full');
+                    document.body.style.overflow = 'hidden';
+                });
+
+                mobileMenu.querySelector('.close-menu').addEventListener('click', function() {
+                    mobileMenu.classList.add('-translate-x-full');
+                    document.body.style.overflow = 'auto';
+                });
+
+                // Close menu when clicking on links
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.add('-translate-x-full');
+                        document.body.style.overflow = 'auto';
+                    });
+                });
+            };
+
+            // Enhanced image loading with error handling
+            const loadAllImages = () => {
+                const images = document.querySelectorAll('img');
+                images.forEach(img => {
+                    if (img.complete) {
+                        img.classList.add('loaded');
+                    } else {
+                        img.addEventListener('load', function() {
+                            this.classList.add('loaded');
+                        });
+                        img.addEventListener('error', function() {
+                            this.classList.add('loaded');
+                            this.src = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVlIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+6IWt5L2O5LiO5LiA5YWl5bm/5ZCNPC90ZXh0Pjwvc3ZnPg==';
+                        });
+                    }
+                });
+            };
+
+            // Flight search tabs functionality
+            const setupFlightTabs = () => {
+                const tabs = document.querySelectorAll('.flight-search-tab button');
+                const forms = document.querySelectorAll('.flight-search-tab form');
+                
+                tabs.forEach((tab, index) => {
+                    tab.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        tabs.forEach(t => {
+                            t.classList.remove('text-blue-600', 'border-b-2', 'border-blue-600');
+                            t.classList.add('text-gray-500', 'hover:text-blue-600');
+                        });
+                        
+                        this.classList.add('text-blue-600', 'border-b-2', 'border-blue-600');
+                        this.classList.remove('text-gray-500', 'hover:text-blue-600');
+                        
+                        // Show different form based on tab (in real app)
+                        alert(`تب ${this.textContent} انتخاب شد!`);
+                    });
+                });
+            };
+
+            // Enhanced passenger counter
+            const setupPassengerCounter = () => {
+                const passengerInputs = document.querySelectorAll('input[type="text"]');
+                
+                passengerInputs.forEach(input => {
+                    if (input.value === '1') {
+                        const container = input.closest('.flex');
+                        const minusBtn = container.querySelector('button:first-child');
+                        const plusBtn = container.querySelector('button:last-child');
+                        
+                        minusBtn.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            let value = parseInt(input.value);
+                            if (value > 1) {
+                                input.value = value - 1;
+                            }
+                        });
+                        
+                        plusBtn.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            let value = parseInt(input.value);
+                            if (value < 9) {
+                                input.value = value + 1;
+                            }
+                        });
+                    }
+                });
+            };
+
+            // Form handling with validation
+            const setupForms = () => {
+                const forms = document.querySelectorAll('form');
+                forms.forEach(form => {
+                    form.addEventListener('submit', function(e) {
+                        e.preventDefault();
+                        
+                        // Basic validation
+                        const requiredFields = form.querySelectorAll('[required]');
+                        let isValid = true;
+                        
+                        requiredFields.forEach(field => {
+                            if (!field.value.trim()) {
+                                isValid = false;
+                                field.classList.add('border-red-500');
+                                setTimeout(() => field.classList.remove('border-red-500'), 2000);
+                            }
+                        });
+                        
+                        if (isValid) {
+                            // Show loading state
+                            const submitBtn = form.querySelector('button[type="submit"]');
+                            const originalText = submitBtn.innerHTML;
+                            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> در حال پردازش...';
+                            submitBtn.disabled = true;
+                            
+                            // Simulate API call
+                            setTimeout(() => {
+                                alert('درخواست شما با موفقیت ثبت شد!');
+                                submitBtn.innerHTML = originalText;
+                                submitBtn.disabled = false;
+                                form.reset();
+                            }, 2000);
+                        }
+                    });
+                });
+            };
+
+            // Smooth scrolling for anchor links
+            const setupSmoothScrolling = () => {
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href');
+                        if (targetId !== '#') {
+                            const targetElement = document.querySelector(targetId);
+                            if (targetElement) {
+                                targetElement.scrollIntoView({
+                                    behavior: 'smooth',
+                                    block: 'start'
+                                });
+                            }
+                        }
+                    });
+                });
+            };
+
+            // Interactive destination cards
+            const setupDestinationCards = () => {
+                const cards = document.querySelectorAll('.destination-card');
+                cards.forEach(card => {
+                    card.addEventListener('click', function() {
+                        const title = this.querySelector('h3').textContent;
+                        alert(`مقصد ${title} انتخاب شد!`);
+                    });
+                    
+                    // Hover effects
+                    card.addEventListener('mouseenter', function() {
+                        this.style.transform = 'translateY(-10px) scale(1.02)';
+                    });
+                    
+                    card.addEventListener('mouseleave', function() {
+                        this.style.transform = 'translateY(0) scale(1)';
+                    });
+                });
+            };
+
+            // Real-time flight search suggestions
+            const setupSearchSuggestions = () => {
+                const searchInputs = document.querySelectorAll('select, input[type="date"]');
+                
+                searchInputs.forEach(input => {
+                    input.addEventListener('focus', function() {
+                        this.style.backgroundColor = '#f8fafc';
+                    });
+                    
+                    input.addEventListener('blur', function() {
+                        this.style.backgroundColor = '';
+                    });
+                    
+                    if (input.tagName === 'SELECT') {
+                        input.addEventListener('change', function() {
+                            console.log(`مقصد انتخاب شده: ${this.value}`);
+                        });
+                    }
+                });
+            };
+
+            // Initialize all functionality
+            setupMobileMenu();
+            loadAllImages();
+            setupForms();
+            setupSmoothScrolling();
+            setupDestinationCards();
+
+            // Enhanced interactive elements
+            document.querySelectorAll('a, button').forEach(el => {
+                // Skip if element has no-hover class
+                if (el.classList.contains('no-hover')) return;
+                
+                // Add hover class on mouseenter
+                el.addEventListener('mouseenter', function() {
+                    this.classList.add('hover-active');
+                    setTimeout(() => {
+                        if (this.classList.contains('hover-active')) {
+                            this.classList.add('hover-scale');
+                        }
+                    }, 100);
+                });
+                
+                // Remove hover class on mouseleave
+                el.addEventListener('mouseleave', function() {
+                    this.classList.remove('hover-active', 'hover-scale');
+                });
+                
+                // Enhanced click effect
+                el.addEventListener('mousedown', function() {
+                    this.classList.add('click-active');
+                });
+                
+                el.addEventListener('mouseup', function() {
+                    this.classList.remove('click-active');
+                });
+                
+                el.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#' || this.type === 'button') {
+                        e.preventDefault();
+                        
+                        // Add ripple effect
+                        const ripple = document.createElement('span');
+                        ripple.className = 'ripple';
+                        this.appendChild(ripple);
+                        
+                        const rect = this.getBoundingClientRect();
+                        const size = Math.max(rect.width, rect.height);
+                        ripple.style.width = ripple.style.height = size + 'px';
+                        ripple.style.left = e.clientX - rect.left - size/2 + 'px';
+                        ripple.style.top = e.clientY - rect.top - size/2 + 'px';
+                        
+                        setTimeout(() => {
+                            ripple.remove();
+                        }, 600);
+                        
+                        // Show custom notification
+                        showToast('عملیات با موفقیت انجام شد!', 'success');
+                    }
+                });
+            });
+
+            // Enhanced toast notifications
+            function showToast(message, type = 'info') {
+                const toast = document.createElement('div');
+                toast.className = `fixed bottom-4 left-4 px-6 py-3 rounded-lg shadow-lg transform translate-y-20 transition-all duration-300 z-50 flex items-center`;
+                
+                // Set color based on type
+                if (type === 'success') {
+                    toast.classList.add('bg-green-600', 'text-white');
+                } else if (type === 'error') {
+                    toast.classList.add('bg-red-600', 'text-white');
+                } else {
+                    toast.classList.add('bg-gray-800', 'text-white');
+                }
+                
+                // Add icon
+                const icon = document.createElement('i');
+                if (type === 'success') {
+                    icon.className = 'fas fa-check-circle ml-2';
+                } else if (type === 'error') {
+                    icon.className = 'fas fa-exclamation-circle ml-2';
+                } else {
+                    icon.className = 'fas fa-info-circle ml-2';
+                }
+                
+                toast.appendChild(icon);
+                toast.appendChild(document.createTextNode(message));
+                document.body.appendChild(toast);
+                
+                // Animate in
+                setTimeout(() => {
+                    toast.classList.remove('translate-y-20');
+                    toast.classList.add('opacity-100');
+                }, 100);
+                
+                // Auto dismiss after 3 seconds
+                setTimeout(() => {
+                    toast.classList.add('opacity-0', 'translate-y-20');
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            }
+
+            // Toast notification function
+            function showToast(message) {
+                const toast = document.createElement('div');
+                toast.className = 'fixed bottom-4 left-4 bg-gray-800 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-20 transition-transform duration-300 z-50';
+                toast.textContent = message;
+                document.body.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.classList.remove('translate-y-20');
+                }, 100);
+                
+                setTimeout(() => {
+                    toast.classList.add('translate-y-20');
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            }
+
+            // Add CSS for ripple effect
+            const style = document.createElement('style');
+            style.textContent = `
+                .ripple {
+                    position: absolute;
+                    border-radius: 50%;
+                    background-color: rgba(255, 255, 255, 0.4);
+                    transform: scale(0);
+                    animation: ripple 0.6s linear;
+                    pointer-events: none;
+                }
+                
+                @keyframes ripple {
+                    to {
+                        transform: scale(4);
+                        opacity: 0;
+                    }
+                }
+                
+                button, a {
+                    position: relative;
+                    overflow: hidden;
+                    transition: all 0.3s ease;
+                }
+                
+                button.hover-scale, a.hover-scale {
+                    transform: scale(1.05);
+                }
+                
+                button.click-active, a.click-active {
+                    transform: scale(0.98);
+                }
+                
+                img.loaded {
+                    opacity: 1;
+                    transition: opacity 0.5s ease-in-out;
+                }
+                
+                .fixed.inset-0 {
+                    z-index: 9999;
+                }
+                
+                .toast-enter {
+                    animation: toast-enter 0.3s forwards;
+                }
+                
+                .toast-exit {
+                    animation: toast-exit 0.3s forwards;
+                }
+                
+                @keyframes toast-enter {
+                    from {
+                        transform: translateY(20px);
+                        opacity: 0;
+                    }
+                    to {
+                        transform: translateY(0);
+                        opacity: 1;
+                    }
+                }
+                
+                @keyframes toast-exit {
+                    from {
+                        transform: translateY(0);
+                        opacity: 1;
+                    }
+                    to {
+                        transform: translateY(20px);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>
